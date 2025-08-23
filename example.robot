@@ -35,9 +35,9 @@ Login To Application
     Click Element    ${Add Employee}
     Wait Until Element Is Visible    ${firstname}    10s  
    
-    Input Text    ${firstname}    John
+    Input Text    ${firstname}    Joseph
     Input Text    ${lastname}    Doe
-    Input Text    ${Employee ID}    12345
+    Input Text    ${Employee ID}    555555
  
     Click Element    ${save}
    
