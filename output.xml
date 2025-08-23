@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.5 on win32)" generated="2025-07-16T16:13:05.065366" rpa="false" schemaversion="5">
+<suite id="s1" name="Example" source="c:\Tasks\Robotframeworkautomation\example.robot">
+<test id="s1-t1" name="Login To Application" line="25">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-07-16T16:13:05.832083" level="INFO">Opening browser 'Chrome' to base url 'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-07-16T16:13:05.831001" elapsed="8.261032"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${text}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-07-16T16:13:14.092822" elapsed="0.728208"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-07-16T16:13:14.822343" level="INFO">Typing text 'Admin' into text field 'xpath=//input[@placeholder='Username']'.</msg>
+<arg>${text}</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-07-16T16:13:14.821887" elapsed="0.117483"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-07-16T16:13:14.941609" level="INFO">Typing text 'admin123' into text field 'xpath=//input[@placeholder='Password']'.</msg>
+<arg>${passwordtext}</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-07-16T16:13:14.940618" elapsed="0.228416"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-07-16T16:13:15.170664" level="INFO">Clicking button 'xpath=//button[@type='submit']'.</msg>
+<arg>${Login}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-07-16T16:13:15.170133" elapsed="1.358856"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>xpath=(//h6[normalize-space()='Dashboard'])[1]</arg>
+<arg>30s</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2025-07-16T16:13:16.530168" elapsed="0.506626"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2025-07-16T16:13:17.064973" level="INFO">Element 'xpath=(//h6[normalize-space()='Dashboard'])[1]' is displayed.</msg>
+<arg>xpath=(//h6[normalize-space()='Dashboard'])[1]</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2025-07-16T16:13:17.037760" elapsed="0.027596"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-07-16T16:13:17.068182" level="INFO">Clicking element 'xpath=(//span[@class='oxd-text oxd-text--span oxd-main-menu-item--name'][normalize-space()='PIM'])[1]'.</msg>
+<arg>${PIM}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-07-16T16:13:17.067256" elapsed="1.046519"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${Add Employee}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-07-16T16:13:18.114707" elapsed="0.474882"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-07-16T16:13:18.591510" level="INFO">Clicking element 'xpath=(//a[normalize-space()='Add Employee'])[1]'.</msg>
+<arg>${Add Employee}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-07-16T16:13:18.590810" elapsed="0.556987"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${firstname}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-07-16T16:13:19.149012" elapsed="0.490545"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-07-16T16:13:19.641400" level="INFO">Typing text 'John' into text field 'xpath=(//input[@placeholder='First Name'])[1]'.</msg>
+<arg>${firstname}</arg>
+<arg>John</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-07-16T16:13:19.640786" elapsed="0.295440"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-07-16T16:13:19.938883" level="INFO">Typing text 'Doe' into text field 'xpath=(//input[@placeholder='Last Name'])[1]'.</msg>
+<arg>${lastname}</arg>
+<arg>Doe</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-07-16T16:13:19.937795" elapsed="0.297857"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-07-16T16:13:20.237367" level="INFO">Typing text '12345' into text field 'xpath=(//input[@class='oxd-input oxd-input--active'])[2]'.</msg>
+<arg>${Employee ID}</arg>
+<arg>12345</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-07-16T16:13:20.236711" elapsed="0.251153"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-07-16T16:13:20.489308" level="INFO">Clicking element 'xpath=(//button[normalize-space()='Save'])[1]'.</msg>
+<arg>${save}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-07-16T16:13:20.488816" elapsed="0.177421"/>
+</kw>
+<status status="PASS" start="2025-07-16T16:13:05.828656" elapsed="14.839610"/>
+</test>
+<doc>Example Robot Framework test suiteallure</doc>
+<status status="PASS" start="2025-07-16T16:13:05.073826" elapsed="15.596762"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Example" id="s1" pass="1" fail="0" skip="0">Example</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
