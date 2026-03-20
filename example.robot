@@ -8,8 +8,9 @@ Library    SeleniumLibrary
 ${URL}   https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
 ${USERNAME}    Admin
 ${PASSWORD}    admin123
-${BROWSER}     Chrome     
+${BROWSER}     Chrome      
 ${Login}      xpath=//button[@type='submit']
+#add login
 ${text}      xpath=//input[@placeholder='Username']
 ${passwordtext}      xpath=//input[@placeholder='Password']
  
